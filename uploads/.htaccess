@@ -1,0 +1,10 @@
+# Seluruh isi folder ini TIDAK boleh diakses langsung lewat URL.
+# Lampiran hanya disajikan oleh tickets/download.php setelah cek hak akses.
+Options -Indexes
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>
